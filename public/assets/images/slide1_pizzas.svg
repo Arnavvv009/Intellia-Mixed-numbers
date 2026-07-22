@@ -1,0 +1,70 @@
+<svg viewBox="0 0 1000 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fsky1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2e205e"/>
+      <stop offset="100%" stop-color="#1b103c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="400" fill="url(#fsky1)"/>
+  <rect x="0" y="330" width="1000" height="70" fill="#0e0724"/>
+
+  <!-- Pizza 1: whole -->
+  <g transform="translate(330,170)">
+    <circle cx="0" cy="0" r="75" fill="#e6a200" stroke="#a86c00" stroke-width="5"/>
+    <circle cx="0" cy="0" r="60" fill="#ffbe1a"/>
+    <circle cx="-20" cy="-15" r="7" fill="#ef4444"/><circle cx="18" cy="10" r="7" fill="#ef4444"/>
+    <circle cx="0" cy="25" r="6" fill="#34d399"/><circle cx="-25" cy="20" r="6" fill="#34d399"/>
+    <circle cx="22" cy="-22" r="6" fill="#34d399"/>
+    <line x1="0" y1="0" x2="0" y2="-75" stroke="#a86c00" stroke-width="2" opacity="0.4"/>
+    <line x1="0" y1="0" x2="65" y2="38" stroke="#a86c00" stroke-width="2" opacity="0.4"/>
+    <line x1="0" y1="0" x2="-65" y2="38" stroke="#a86c00" stroke-width="2" opacity="0.4"/>
+    <text x="0" y="105" text-anchor="middle" font-family="Nunito, sans-serif" font-size="14" font-weight="800" fill="#f0eaff">Pizza 1 — WHOLE</text>
+  </g>
+
+  <!-- Pizza 2: whole -->
+  <g transform="translate(510,170)">
+    <circle cx="0" cy="0" r="75" fill="#e6a200" stroke="#a86c00" stroke-width="5"/>
+    <circle cx="0" cy="0" r="60" fill="#ffbe1a"/>
+    <circle cx="-15" cy="10" r="7" fill="#ef4444"/><circle cx="22" cy="-10" r="7" fill="#ef4444"/>
+    <circle cx="5" cy="-28" r="6" fill="#34d399"/><circle cx="-28" cy="-15" r="6" fill="#34d399"/>
+    <circle cx="18" cy="22" r="6" fill="#34d399"/>
+    <line x1="0" y1="0" x2="0" y2="-75" stroke="#a86c00" stroke-width="2" opacity="0.4"/>
+    <line x1="0" y1="0" x2="65" y2="38" stroke="#a86c00" stroke-width="2" opacity="0.4"/>
+    <line x1="0" y1="0" x2="-65" y2="38" stroke="#a86c00" stroke-width="2" opacity="0.4"/>
+    <text x="0" y="105" text-anchor="middle" font-family="Nunito, sans-serif" font-size="14" font-weight="800" fill="#f0eaff">Pizza 2 — WHOLE</text>
+  </g>
+
+  <!-- Pizza 3: 3/4 eaten (1 slice missing) -->
+  <g transform="translate(700,170)">
+    <path d="M0 0 L75 0 A75 75 0 1 1 -18.75 -72.4 Z" fill="#e6a200" stroke="#a86c00" stroke-width="5"/>
+    <path d="M0 0 L60 0 A60 60 0 1 1 -15 -57.9 Z" fill="#ffbe1a"/>
+    <circle cx="20" cy="-15" r="6" fill="#ef4444"/><circle cx="-15" cy="-30" r="6" fill="#34d399"/>
+    <circle cx="10" cy="10" r="5" fill="#34d399"/>
+    <line x1="0" y1="0" x2="0" y2="-75" stroke="#a86c00" stroke-width="2" opacity="0.4"/>
+    <line x1="0" y1="0" x2="65" y2="38" stroke="#a86c00" stroke-width="2" opacity="0.4"/>
+    <line x1="0" y1="0" x2="-18.75" y2="-72.4" stroke="#a86c00" stroke-width="2" opacity="0.4"/>
+    <text x="0" y="105" text-anchor="middle" font-family="Nunito, sans-serif" font-size="14" font-weight="800" fill="#f0eaff">Pizza 3 — ¾ LEFT</text>
+    <text x="0" y="-90" text-anchor="middle" font-size="20">😋</text>
+  </g>
+
+  <!-- Robo, delighted -->
+  <g transform="translate(140,220)">
+    <rect x="-4" y="-40" width="10" height="18" fill="#4d3b84" rx="4"/>
+    <circle cx="1" cy="-42" r="7" fill="#ffbe1a"/>
+    <rect x="-6" y="46" width="10" height="28" fill="#ff8a50" rx="4"/>
+    <rect x="72" y="46" width="10" height="28" fill="#ff8a50" rx="4"/>
+    <rect x="-20" y="-22" width="90" height="90" rx="20" fill="#2d1c69" stroke="#4d3b84" stroke-width="5"/>
+    <rect x="-8" y="-10" width="66" height="66" rx="12" fill="#1b103c"/>
+    <circle cx="10" cy="18" r="7" fill="#00f3ff"/>
+    <circle cx="42" cy="18" r="7" fill="#00f3ff"/>
+    <path d="M8 40 Q25 52 42 40" stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <rect x="0" y="68" width="16" height="30" rx="6" fill="#4d3b84"/>
+    <rect x="40" y="68" width="16" height="30" rx="6" fill="#4d3b84"/>
+    <rect x="66" y="10" width="70" height="14" rx="7" fill="#2d1c69" transform="rotate(-16 66 10)"/>
+  </g>
+
+  <g opacity="0.5">
+    <circle cx="60" cy="60" r="5" fill="#a78bfa"/>
+    <circle cx="950" cy="70" r="4" fill="#34d399"/>
+  </g>
+</svg>

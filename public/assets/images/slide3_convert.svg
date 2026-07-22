@@ -1,0 +1,63 @@
+<svg viewBox="0 0 1000 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fsky3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2e205e"/>
+      <stop offset="100%" stop-color="#1b103c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="400" fill="url(#fsky3)"/>
+  <rect x="0" y="330" width="1000" height="70" fill="#0e0724"/>
+
+  <!-- All pizzas cut into quarters, slices lined up -->
+  <g transform="translate(260,60)">
+    <rect x="0" y="0" width="500" height="230" rx="16" fill="#0e0724" stroke="#4d3b84" stroke-width="4"/>
+    <text x="250" y="30" text-anchor="middle" font-family="Nunito, sans-serif" font-size="16" font-weight="900" fill="#ffbe1a">2¾ = 11 Quarter-Slices</text>
+
+    <g>
+      <!-- 11 filled slices, 1 empty (12 total quarter slots since 3 wholes x 4) -->
+      <!-- Pizza A: 4 slices -->
+      <rect x="20" y="60" width="40" height="50" rx="6" fill="#ffbe1a" stroke="#e6a200" stroke-width="2"/>
+      <rect x="65" y="60" width="40" height="50" rx="6" fill="#ffbe1a" stroke="#e6a200" stroke-width="2"/>
+      <rect x="110" y="60" width="40" height="50" rx="6" fill="#ffbe1a" stroke="#e6a200" stroke-width="2"/>
+      <rect x="155" y="60" width="40" height="50" rx="6" fill="#ffbe1a" stroke="#e6a200" stroke-width="2"/>
+      <text x="107" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#bca8f2">Pizza 1 (4 slices)</text>
+
+      <!-- Pizza B: 4 slices -->
+      <rect x="210" y="60" width="40" height="50" rx="6" fill="#ff8a50" stroke="#c96428" stroke-width="2"/>
+      <rect x="255" y="60" width="40" height="50" rx="6" fill="#ff8a50" stroke="#c96428" stroke-width="2"/>
+      <rect x="300" y="60" width="40" height="50" rx="6" fill="#ff8a50" stroke="#c96428" stroke-width="2"/>
+      <rect x="345" y="60" width="40" height="50" rx="6" fill="#ff8a50" stroke="#c96428" stroke-width="2"/>
+      <text x="297" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#bca8f2">Pizza 2 (4 slices)</text>
+
+      <!-- Pizza C: 3 filled + 1 empty -->
+      <rect x="400" y="60" width="40" height="50" rx="6" fill="#a78bfa" stroke="#7c5cd8" stroke-width="2"/>
+      <rect x="20" y="150" width="40" height="50" rx="6" fill="#a78bfa" stroke="#7c5cd8" stroke-width="2"/>
+      <rect x="65" y="150" width="40" height="50" rx="6" fill="#a78bfa" stroke="#7c5cd8" stroke-width="2"/>
+      <rect x="110" y="150" width="40" height="50" rx="6" fill="none" stroke="#a78bfa" stroke-width="2.5" stroke-dasharray="4 4"/>
+      <text x="65" y="215" text-anchor="middle" font-size="11" font-weight="700" fill="#bca8f2">Pizza 3 (3 of 4 slices)</text>
+    </g>
+
+    <text x="450" y="185" text-anchor="middle" font-family="monospace" font-size="20" font-weight="900" fill="#34d399">11/4</text>
+  </g>
+
+  <!-- Robo counting on fingers -->
+  <g transform="translate(140,230)">
+    <rect x="-4" y="-40" width="10" height="18" fill="#4d3b84" rx="4"/>
+    <circle cx="1" cy="-42" r="7" fill="#ffbe1a"/>
+    <rect x="-6" y="46" width="10" height="28" fill="#ff8a50" rx="4"/>
+    <rect x="72" y="46" width="10" height="28" fill="#ff8a50" rx="4"/>
+    <rect x="-20" y="-22" width="90" height="90" rx="20" fill="#2d1c69" stroke="#4d3b84" stroke-width="5"/>
+    <rect x="-8" y="-10" width="66" height="66" rx="12" fill="#1b103c"/>
+    <path d="M4 16 L12 8 M4 8 L12 16" stroke="#00f3ff" stroke-width="3" stroke-linecap="round"/>
+    <path d="M36 16 L44 8 M36 8 L44 16" stroke="#00f3ff" stroke-width="3" stroke-linecap="round"/>
+    <path d="M8 34 Q25 48 42 34" fill="#ffbe1a" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <rect x="0" y="68" width="16" height="30" rx="6" fill="#4d3b84"/>
+    <rect x="40" y="68" width="16" height="30" rx="6" fill="#4d3b84"/>
+    <text x="80" y="-10" font-size="20" font-weight="900" fill="#34d399">2×4+3=11</text>
+  </g>
+
+  <g opacity="0.5">
+    <circle cx="900" cy="70" r="5" fill="#4a90d9"/>
+    <circle cx="60" cy="70" r="4" fill="#ffbe1a"/>
+  </g>
+</svg>
