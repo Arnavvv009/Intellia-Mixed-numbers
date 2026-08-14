@@ -78,7 +78,7 @@ export default function ReflectPhase({
   const worldsCompleted = worldScores.filter(score => score !== null).length;
 
   return (
-    <div className="main-card reflect-card-frame" style={{ flex: '1', display: 'flex', flexDirection: 'column', overflow: 'hidden', padding: '12px 16px', justifyContent: 'space-between' }}>
+    <div className="main-card reflect-card-frame" style={{ flex: '1', display: 'flex', flexDirection: 'column', overflow: 'hidden', padding: '16px 20px', justifyContent: 'space-between' }}>
       <Mascot
         mood="excited"
         bubble="Amazing work! Let me hear your thoughts on mixed numbers! 📋"
@@ -87,7 +87,7 @@ export default function ReflectPhase({
       <h2
         style={{
           color: 'var(--accent-gold)',
-          fontSize: '24px',
+          fontSize: '28px',
           fontWeight: '900',
           textAlign: 'center',
           margin: '4px 0 10px 0'
@@ -97,31 +97,31 @@ export default function ReflectPhase({
       </h2>
 
       {/* Stats Row */}
-      <div className="results-stats-row" style={{ marginBottom: '12px' }}>
+      <div className="results-stats-row" style={{ marginBottom: '14px' }}>
         <div className="results-stat-card">
-          <div style={{ fontSize: '28px', marginBottom: '2px' }}>⭐</div>
-          <div className="results-stat-val" style={{ fontWeight: '900', fontSize: '22px' }}>{totalStarsEarned}</div>
-          <div className="results-stat-label" style={{ fontWeight: '800', fontSize: '11px' }}>Total Stars</div>
+          <div style={{ fontSize: '32px', marginBottom: '4px' }}>⭐</div>
+          <div className="results-stat-val" style={{ fontWeight: '900', fontSize: '26px' }}>{totalStarsEarned}</div>
+          <div className="results-stat-label" style={{ fontWeight: '800', fontSize: '13px' }}>Total Stars</div>
         </div>
         <div className="results-stat-card">
-          <div style={{ fontSize: '28px', marginBottom: '2px' }}>✅</div>
-          <div className="results-stat-val" style={{ fontWeight: '900', fontSize: '22px' }}>{correctAnswers}</div>
-          <div className="results-stat-label" style={{ fontWeight: '800', fontSize: '11px' }}>Correct Answers</div>
+          <div style={{ fontSize: '32px', marginBottom: '4px' }}>✅</div>
+          <div className="results-stat-val" style={{ fontWeight: '900', fontSize: '26px' }}>{correctAnswers}</div>
+          <div className="results-stat-label" style={{ fontWeight: '800', fontSize: '13px' }}>Correct Answers</div>
         </div>
         <div className="results-stat-card">
-          <div style={{ fontSize: '28px', marginBottom: '2px' }}>🍕</div>
-          <div className="results-stat-val" style={{ fontWeight: '900', fontSize: '22px' }}>{worldsCompleted}/10</div>
-          <div className="results-stat-label" style={{ fontWeight: '800', fontSize: '11px' }}>Worlds Completed</div>
+          <div style={{ fontSize: '32px', marginBottom: '4px' }}>🍕</div>
+          <div className="results-stat-val" style={{ fontWeight: '900', fontSize: '26px' }}>{worldsCompleted}/10</div>
+          <div className="results-stat-label" style={{ fontWeight: '800', fontSize: '13px' }}>Worlds Completed</div>
         </div>
       </div>
 
       {/* World Progress Section */}
-      <div style={{ marginBottom: '10px' }}>
+      <div style={{ marginBottom: '12px' }}>
         <h3 style={{
           color: 'var(--text-primary)',
-          marginBottom: '6px',
-          fontSize: '15px',
-          fontWeight: '800',
+          marginBottom: '8px',
+          fontSize: '18px',
+          fontWeight: '900',
           textAlign: 'center'
         }}>
           World Progress
@@ -129,9 +129,9 @@ export default function ReflectPhase({
         <div style={{
           display: 'grid',
           gridTemplateColumns: 'repeat(5, 1fr)',
-          gap: '6px',
+          gap: '8px',
           justifyContent: 'center',
-          maxWidth: '550px',
+          maxWidth: '580px',
           marginLeft: 'auto',
           marginRight: 'auto'
         }}>
@@ -142,21 +142,22 @@ export default function ReflectPhase({
               <div
                 key={idx}
                 style={{
-                  background: completed ? 'rgba(255, 190, 26, 0.18)' : 'rgba(255, 255, 255, 0.05)',
-                  borderRadius: '6px',
-                  padding: '4px',
+                  background: completed ? 'rgba(255, 190, 26, 0.2)' : 'rgba(255, 255, 255, 0.06)',
+                  border: completed ? '1px solid rgba(255,190,26,0.4)' : '1px solid rgba(255,255,255,0.08)',
+                  borderRadius: '8px',
+                  padding: '6px',
                   display: 'flex',
                   flexDirection: 'column',
                   alignItems: 'center',
-                  gap: '2px'
+                  gap: '3px'
                 }}
               >
-                <span style={{ fontSize: '16px' }}>{world.emoji}</span>
-                <div style={{ display: 'flex', gap: '1px' }}>
+                <span style={{ fontSize: '18px' }}>{world.emoji}</span>
+                <div style={{ display: 'flex', gap: '2px' }}>
                   {[0, 1, 2].map(i => (
                     <span
                       key={i}
-                      style={{ fontSize: '9px', opacity: i < stars ? 1 : 0.2 }}
+                      style={{ fontSize: '11px', opacity: i < stars ? 1 : 0.25 }}
                     >
                       ⭐
                     </span>
@@ -169,41 +170,41 @@ export default function ReflectPhase({
       </div>
 
       {/* Reflection Section */}
-      <div style={{ textAlign: 'center', marginBottom: '6px' }}>
+      <div style={{ textAlign: 'center', marginBottom: '10px' }}>
         <h3 style={{
           color: 'var(--accent-gold)',
-          fontSize: '17px',
+          fontSize: '22px',
           fontWeight: '900',
-          marginBottom: '4px'
+          marginBottom: '6px'
         }}>
           Time to Reflect!
         </h3>
         <p style={{
           color: '#ffffff',
-          fontSize: '13px',
+          fontSize: '17px',
           fontWeight: '800',
-          marginBottom: '6px'
+          marginBottom: '8px'
         }}>
           {REFLECTION_PROMPTS[0]}
         </p>
         <div style={{
-          background: 'rgba(255, 255, 255, 0.08)',
-          border: '1.5px solid rgba(255, 190, 26, 0.2)',
-          borderRadius: '8px',
-          padding: '8px 12px',
-          color: 'var(--text-muted-lavender)',
-          fontSize: '12px',
-          fontWeight: '700',
-          lineHeight: '1.4'
+          background: 'rgba(255, 255, 255, 0.1)',
+          border: '1.5px solid rgba(255, 190, 26, 0.3)',
+          borderRadius: '10px',
+          padding: '12px 16px',
+          color: '#ffffff',
+          fontSize: '15px',
+          fontWeight: '800',
+          lineHeight: '1.5'
         }}>
-          A <strong style={{ color: 'var(--accent-gold)' }}>proper fraction</strong> is always less than 1 whole (like ¾). A <strong style={{ color: 'var(--accent-gold)' }}>mixed number</strong> has a whole number PLUS a fraction (like 2¾) — so it is always greater than 1 whole!
+          A <strong style={{ color: 'var(--accent-gold)', fontSize: '16px' }}>proper fraction</strong> is always less than 1 whole (like ¾). A <strong style={{ color: 'var(--accent-gold)', fontSize: '16px' }}>mixed number</strong> has a whole number PLUS a fraction (like 2¾) — so it is always greater than 1 whole!
         </div>
       </div>
 
       <button
         className="btn-gold"
         onClick={onReset}
-        style={{ alignSelf: 'center', padding: '10px 24px', fontSize: '14px', fontWeight: '900' }}
+        style={{ alignSelf: 'center', padding: '14px 32px', fontSize: '18px', fontWeight: '900' }}
       >
         🔄 Start a New Journey
       </button>

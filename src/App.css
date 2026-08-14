@@ -277,18 +277,18 @@ h1, h2, h3, h4, h5, h6 {
 .card-header-badge {
   align-self: center;
   background-color: var(--surface-pill-dark);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
   border-radius: 999px;
-  padding: 5px 12px;
-  font-size: 10px;
-  font-weight: 700;
+  padding: 6px 16px;
+  font-size: 13px;
+  font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 1px;
   color: var(--accent-gold);
-  margin-bottom: 10px;
+  margin-bottom: 12px;
   display: flex;
   align-items: center;
-  gap: 5px;
+  gap: 6px;
 }
 
 /* ================= MASCOT SPEC ================= */
@@ -301,8 +301,8 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .mascot-avatar-circle {
-  width: 44px;
-  height: 44px;
+  width: 48px;
+  height: 48px;
   background: radial-gradient(circle, #ffe17d 0%, #f5b82e 100%);
   border-radius: 50%;
   display: flex;
@@ -317,11 +317,11 @@ h1, h2, h3, h4, h5, h6 {
   color: #1e0b3b;
   border-radius: 14px;
   border-top-left-radius: 4px;
-  padding: 10px 14px;
+  padding: 12px 18px;
   font-family: var(--font-display);
-  font-weight: 600;
-  font-size: 13px;
-  line-height: 1.4;
+  font-weight: 800;
+  font-size: 16px;
+  line-height: 1.45;
   position: relative;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
@@ -531,20 +531,20 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .simulate-heading {
-  font-size: 22px;
+  font-size: 26px;
   font-weight: 900;
   color: var(--accent-gold);
-  margin-bottom: 4px;
+  margin-bottom: 6px;
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 6px;
+  gap: 8px;
 }
 
 .simulate-sub {
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 800;
-  color: #ece9f5;
+  color: #ffffff;
 }
 
 .simulate-tabs {
@@ -567,19 +567,20 @@ h1, h2, h3, h4, h5, h6 {
 
 .sim-tab {
   flex: 1;
-  min-width: 110px;
+  min-width: 120px;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 6px;
   background-color: var(--surface-card);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: 10px;
-  padding: 8px;
+  border: 1.5px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  padding: 10px 14px;
   cursor: pointer;
   transition: all 0.2s ease;
   user-select: none;
-  font-size: 12px;
+  font-size: 15px;
+  font-weight: 800;
 }
 
 .sim-tab:hover {
@@ -590,56 +591,59 @@ h1, h2, h3, h4, h5, h6 {
   background-color: var(--accent-gold) !important;
   color: #130a2a !important;
   border-color: var(--accent-gold);
-  font-weight: 700;
+  font-weight: 900;
 }
 
 .sim-tab-badge {
-  width: 20px;
-  height: 20px;
-  border-radius: 5px;
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
   display: flex;
   align-items: center;
   justify-content: center;
   font-family: var(--font-display);
-  font-size: 11px;
-  font-weight: 800;
+  font-size: 13px;
+  font-weight: 900;
   color: white;
 }
 
 .sim-station-title {
   color: var(--accent-gold);
-  font-size: 18px;
-  margin-bottom: 4px;
+  font-size: 24px;
+  font-weight: 900;
+  margin-bottom: 6px;
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
 }
 
 .sim-station-instruction {
-  font-size: 12px;
-  color: var(--text-muted-lavender);
-  margin-bottom: 14px;
+  font-size: 16px;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 16px;
+  line-height: 1.45;
 }
 
 /* Station A Solid Explorer */
 .shape-selector-row {
   display: flex;
   justify-content: center;
-  gap: 6px;
-  margin-bottom: 14px;
+  gap: 8px;
+  margin-bottom: 16px;
   width: 100%;
   flex-wrap: wrap;
 }
 
 .shape-selector-btn {
   background-color: var(--surface-pill-dark);
-  border: 1.5px solid rgba(255, 255, 255, 0.1);
+  border: 1.5px solid rgba(255, 255, 255, 0.18);
   border-radius: 999px;
-  padding: 6px 12px;
-  color: var(--text-muted-lavender);
+  padding: 8px 16px;
+  color: #ffffff;
   font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 12px;
+  font-weight: 800;
+  font-size: 15px;
   cursor: pointer;
   transition: all 0.2s ease;
 }
@@ -652,6 +656,7 @@ h1, h2, h3, h4, h5, h6 {
   background-color: var(--accent-gold);
   color: #1b103c;
   border-color: var(--accent-gold);
+  font-weight: 900;
 }
 
 .view-3d-stage {
@@ -678,8 +683,8 @@ h1, h2, h3, h4, h5, h6 {
 .highlight-controls {
   display: flex;
   justify-content: center;
-  gap: 6px;
-  margin-bottom: 14px;
+  gap: 8px;
+  margin-bottom: 16px;
   width: 100%;
   flex-wrap: wrap;
 }
@@ -688,11 +693,11 @@ h1, h2, h3, h4, h5, h6 {
   background-color: var(--surface-card-nested);
   border: 1.5px solid #4a3485;
   color: var(--text-primary);
-  border-radius: 10px;
-  padding: 8px 12px;
+  border-radius: 12px;
+  padding: 10px 16px;
   font-family: var(--font-display);
-  font-weight: 600;
-  font-size: 12px;
+  font-weight: 800;
+  font-size: 15px;
   cursor: pointer;
   transition: all 0.2s ease;
 }
@@ -705,13 +710,14 @@ h1, h2, h3, h4, h5, h6 {
   background-color: #4a3485;
   border-color: var(--accent-gold);
   color: var(--accent-gold);
+  font-weight: 900;
 }
 
 .property-live-tally {
   background-color: var(--surface-card-nested);
   border-radius: 12px;
-  padding: 10px;
-  margin-bottom: 14px;
+  padding: 12px;
+  margin-bottom: 16px;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -721,23 +727,23 @@ h1, h2, h3, h4, h5, h6 {
 
 .tally-row {
   display: flex;
-  gap: 12px;
+  gap: 14px;
   font-family: var(--font-display);
-  font-size: 14px;
-  font-weight: 700;
-  margin-bottom: 4px;
+  font-size: 16px;
+  font-weight: 800;
+  margin-bottom: 6px;
 }
 
 .tally-item {
   display: flex;
   align-items: center;
-  gap: 4px;
+  gap: 6px;
 }
 
 .tally-classification {
-  font-size: 12px;
+  font-size: 14px;
   color: var(--accent-gold);
-  font-weight: 600;
+  font-weight: 800;
 }
 
 /* Station B Property Match */
@@ -1273,11 +1279,12 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .quiz-question-text {
-  font-size: 18px;
-  line-height: 1.4;
+  font-size: 22px;
+  line-height: 1.45;
   text-align: center;
-  font-weight: 700;
-  margin-bottom: 6px;
+  font-weight: 900;
+  color: #ffffff;
+  margin-bottom: 8px;
 }
 
 .quiz-visual-area {
@@ -1285,9 +1292,9 @@ h1, h2, h3, h4, h5, h6 {
   justify-content: center;
   align-items: center;
   width: 100%;
-  max-width: 320px;
-  height: 135px;
-  margin-bottom: 28px;
+  max-width: 340px;
+  height: 145px;
+  margin-bottom: 24px;
 }
 
 .quiz-visual-area .view-3d-stage {
@@ -1301,9 +1308,9 @@ h1, h2, h3, h4, h5, h6 {
 .answer-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 12px;
+  gap: 14px;
   width: 100%;
-  margin-top: 20px;
+  margin-top: 16px;
 }
 
 .answer-btn {
@@ -1311,11 +1318,11 @@ h1, h2, h3, h4, h5, h6 {
   border: 2px solid #4a3485;
   border-radius: 14px;
   color: var(--text-primary);
-  min-height: 60px;
-  padding: 10px;
+  min-height: 64px;
+  padding: 12px 16px;
   font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 14px;
+  font-weight: 800;
+  font-size: 18px;
   cursor: pointer;
   transition: all 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
   display: flex;

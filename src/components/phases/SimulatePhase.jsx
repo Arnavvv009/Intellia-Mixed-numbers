@@ -120,7 +120,13 @@ export default function SimulatePhase({ onNext, playSound, speak }) {
 
   // --- STATION A HANDLERS ---
   const handleHighlightToggle = (mode) => {
-    setHighlightMode(prev => (prev === mode ? null : mode));
+    setHighlightMode(prev => {
+      const nextMode = prev === mode ? null : mode;
+      if (nextMode && MIXED_PARTS[nextMode]?.funFact) {
+        speak(MIXED_PARTS[nextMode].funFact);
+      }
+      return nextMode;
+    });
     playSound('explore');
 
     setExplorerTracks(prev => {

@@ -99,7 +99,7 @@ export default function StoryPhase({ onNext, speak }) {
 
   return (
     <div style={{ width: '100%', display: 'flex', flexDirection: 'column', flex: '1', minHeight: '0' }}>
-      <div className="story-header">
+      <div className="story-header" style={{ fontSize: '15px', fontWeight: '800', marginBottom: '8px' }}>
         <span>Slide {slideIdx + 1} of {slidesData.length}</span>
         <div className="story-dots">
           {slidesData.map((_, idx) => (
@@ -116,21 +116,21 @@ export default function StoryPhase({ onNext, speak }) {
         <div className="progress-fill" style={{ width: `${pct}%` }} />
       </div>
 
-      <div className="main-card" style={{ flex: '1', display: 'flex', flexDirection: 'column', paddingBottom: '16px', overflow: 'hidden' }}>
-        <div className="story-img-bleed">
+      <div className="main-card" style={{ flex: '1', display: 'flex', flexDirection: 'column', padding: '16px 20px', overflow: 'hidden' }}>
+        <div className="story-img-bleed" style={{ height: '280px' }}>
           <CurrentIllustration />
         </div>
 
-        <div className="story-content-section" style={{ flex: '1', display: 'flex', flexDirection: 'column', gap: '10px', paddingTop: '12px' }}>
-          <h2 className="story-title" style={{ fontSize: '20px', fontWeight: '800', color: 'var(--accent-gold)', margin: 0 }}>
+        <div className="story-content-section" style={{ flex: '1', display: 'flex', flexDirection: 'column', gap: '12px', paddingTop: '12px' }}>
+          <h2 className="story-title" style={{ fontSize: '26px', fontWeight: '900', color: 'var(--accent-gold)', margin: 0 }}>
             {currentSlide.title}
           </h2>
 
-          <p className="story-body" style={{ fontSize: '15px', color: '#ece9f5', lineHeight: '1.5', margin: 0 }}>
+          <p className="story-body" style={{ fontSize: '19px', color: '#ffffff', fontWeight: '800', lineHeight: '1.55', margin: 0 }}>
             {currentSlide.body}
           </p>
 
-          <div className="hint-fact-pill" style={{ alignSelf: 'flex-start' }}>
+          <div className="hint-fact-pill" style={{ alignSelf: 'flex-start', fontSize: '16px', fontWeight: '800', padding: '10px 18px' }}>
             ✨ {currentSlide.fact} ✨
           </div>
 
@@ -143,11 +143,11 @@ export default function StoryPhase({ onNext, speak }) {
           className="btn-nav-outline"
           onClick={handlePrev}
           disabled={slideIdx === 0}
-          style={{ opacity: slideIdx === 0 ? 0.5 : 1 }}
+          style={{ opacity: slideIdx === 0 ? 0.5 : 1, fontSize: '17px', fontWeight: '800', padding: '12px 24px' }}
         >
           ← Previous
         </button>
-        <button className="btn-nav-outline" onClick={handleNext}>
+        <button className="btn-nav-outline" onClick={handleNext} style={{ fontSize: '17px', fontWeight: '800', padding: '12px 24px' }}>
           {slideIdx < slidesData.length - 1 ? "Next ➔" : "Go to Practice ➔"}
         </button>
       </div>

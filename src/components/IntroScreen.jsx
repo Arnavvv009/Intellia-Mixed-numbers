@@ -3,48 +3,53 @@ import Mascot from './shared/Mascot';
 
 export default function IntroScreen({ onBegin }) {
   return (
-    <div className="main-card" style={{ alignItems: 'center', textAlign: 'center', minHeight: '520px' }}>
+    <div className="main-card" style={{ alignItems: 'center', textAlign: 'center', minHeight: '520px', padding: '24px 20px' }}>
       {/* Curriculum Badge */}
-      <div className="card-header-badge">
+      <div className="card-header-badge" style={{ fontSize: '14px', padding: '7px 18px', fontWeight: '800' }}>
         <span>✨</span> MOE Curriculum · Grade 5 · Fractions
       </div>
 
       {/* Main Page Title */}
-      <h1 style={{ fontSize: '44px', lineHeight: '1.1', marginBottom: '24px', fontWeight: '900' }}>
+      <h1 style={{ fontSize: '52px', lineHeight: '1.08', marginBottom: '20px', fontWeight: '900', letterSpacing: '-0.5px' }}>
         <span className="title-white">Mixed</span><br />
-        <span className="title-gold">Numbers!</span>
+        <span className="title-gold" style={{ fontSize: '56px' }}>Numbers!</span>
       </h1>
 
       {/* Mascot Greeting */}
-      <Mascot mood="curious" bubble="Ready to mix whole numbers and fractions together? Let's go! 🍕" />
+      <div style={{ maxWidth: '640px', width: '100%', marginBottom: '20px' }}>
+        <Mascot mood="curious" bubble="Ready to mix whole numbers and fractions together? Let's go! 🍕" />
+      </div>
 
       {/* Introductory Paragraph */}
       <p style={{
-        color: 'var(--text-muted-lavender)',
-        fontSize: '15px',
-        lineHeight: '1.6',
-        maxWidth: '580px',
-        marginBottom: '24px'
+        color: '#ffffff',
+        fontSize: '19px',
+        lineHeight: '1.65',
+        fontWeight: '700',
+        maxWidth: '660px',
+        marginBottom: '24px',
+        textShadow: '0 2px 4px rgba(0,0,0,0.3)'
       }}>
         Join Robo the Robot and discover how whole numbers and fractions combine, convert to improper fractions, and find their place on a number line — through stories, simulations, and exciting games!
       </p>
 
-      {/* Journey Map Section (3 + 2 layout) */}
+      {/* Journey Map Section */}
       <div style={{
         backgroundColor: 'var(--surface-card-nested)',
-        border: '1px solid rgba(255, 255, 255, 0.05)',
-        borderRadius: '18px',
-        padding: '16px 20px',
+        border: '1.5px solid rgba(255, 255, 255, 0.12)',
+        borderRadius: '20px',
+        padding: '20px 24px',
         width: '100%',
-        maxWidth: '620px',
+        maxWidth: '660px',
         textAlign: 'center',
-        marginBottom: '24px'
+        marginBottom: '28px',
+        boxShadow: '0 6px 20px rgba(0,0,0,0.25)'
       }}>
         <div style={{
-          fontSize: '11px',
-          fontWeight: '800',
+          fontSize: '14px',
+          fontWeight: '900',
           color: 'var(--accent-gold)',
-          letterSpacing: '1px',
+          letterSpacing: '1.5px',
           marginBottom: '16px'
         }}>
           YOUR LEARNING JOURNEY
@@ -53,66 +58,66 @@ export default function IntroScreen({ onBegin }) {
           display: 'flex',
           flexWrap: 'wrap',
           justifyContent: 'center',
-          gap: '8px',
-          color: 'var(--text-muted-lavender)',
-          fontSize: '12px',
-          fontWeight: '700',
-          marginBottom: '8px'
+          gap: '10px',
+          color: '#ffffff',
+          fontSize: '15px',
+          fontWeight: '800',
+          marginBottom: '10px'
         }}>
-          <div style={{ background: '#1b103c', padding: '8px 14px', borderRadius: '10px', display: 'flex', alignItems: 'center', gap: '6px' }}>🔍 Wonder</div>
-          <div style={{ background: '#1b103c', padding: '8px 14px', borderRadius: '10px', display: 'flex', alignItems: 'center', gap: '6px' }}>📖 Story</div>
-          <div style={{ background: '#1b103c', padding: '8px 14px', borderRadius: '10px', display: 'flex', alignItems: 'center', gap: '6px' }}>✏️ Simulate</div>
+          <div style={{ background: '#1b103c', padding: '10px 18px', borderRadius: '12px', display: 'flex', alignItems: 'center', gap: '8px', border: '1px solid rgba(255,190,26,0.3)' }}>🔍 Wonder</div>
+          <div style={{ background: '#1b103c', padding: '10px 18px', borderRadius: '12px', display: 'flex', alignItems: 'center', gap: '8px', border: '1px solid rgba(255,190,26,0.3)' }}>📖 Story</div>
+          <div style={{ background: '#1b103c', padding: '10px 18px', borderRadius: '12px', display: 'flex', alignItems: 'center', gap: '8px', border: '1px solid rgba(255,190,26,0.3)' }}>✏️ Simulate</div>
         </div>
         <div style={{
           display: 'flex',
           flexWrap: 'wrap',
           justifyContent: 'center',
-          gap: '8px',
-          color: 'var(--text-muted-lavender)',
-          fontSize: '12px',
-          fontWeight: '700'
+          gap: '10px',
+          color: '#ffffff',
+          fontSize: '15px',
+          fontWeight: '800'
         }}>
-          <div style={{ background: '#1b103c', padding: '8px 14px', borderRadius: '10px', display: 'flex', alignItems: 'center', gap: '6px' }}>🎮 Practice</div>
-          <div style={{ background: '#1b103c', padding: '8px 14px', borderRadius: '10px', display: 'flex', alignItems: 'center', gap: '6px' }}>📋 Reflect</div>
+          <div style={{ background: '#1b103c', padding: '10px 18px', borderRadius: '12px', display: 'flex', alignItems: 'center', gap: '8px', border: '1px solid rgba(255,190,26,0.3)' }}>🎮 Practice</div>
+          <div style={{ background: '#1b103c', padding: '10px 18px', borderRadius: '12px', display: 'flex', alignItems: 'center', gap: '8px', border: '1px solid rgba(255,190,26,0.3)' }}>📋 Reflect</div>
         </div>
       </div>
 
       {/* CTA Button */}
-      <button className="btn-gold" onClick={onBegin} style={{ marginBottom: '28px' }}>
+      <button className="btn-gold" onClick={onBegin} style={{ marginBottom: '32px', fontSize: '22px', padding: '16px 44px', fontWeight: '900' }}>
         🚀 Begin Your Journey!
       </button>
 
-      {/* Feature Highlights (3 + 2 layout) */}
+      {/* Feature Highlights Cards */}
       <div style={{
         display: 'flex',
         flexDirection: 'column',
-        gap: '10px',
+        gap: '12px',
         width: '100%',
-        maxWidth: '620px',
+        maxWidth: '660px',
         alignItems: 'center'
       }}>
-        <div style={{ display: 'flex', gap: '10px', width: '100%', justifyContent: 'center', flexWrap: 'wrap' }}>
-          <div style={{ flex: '1 1 110px', maxWidth: '160px', backgroundColor: 'rgba(14, 7, 36, 0.4)', borderRadius: '14px', padding: '14px', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '8px' }}>
-            <span style={{ fontSize: '32px' }}>🍕</span>
-            <span style={{ fontSize: '13px', fontWeight: '700', color: 'var(--text-muted-lavender)' }}>4 Number Parts</span>
+        <div style={{ display: 'flex', gap: '12px', width: '100%', justifyContent: 'center', flexWrap: 'wrap' }}>
+          <div style={{ flex: '1 1 120px', maxWidth: '180px', backgroundColor: 'rgba(14, 7, 36, 0.5)', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '16px', padding: '16px', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '8px' }}>
+            <span style={{ fontSize: '36px' }}>🍕</span>
+            <span style={{ fontSize: '15px', fontWeight: '800', color: '#ffffff' }}>4 Number Parts</span>
           </div>
-          <div style={{ flex: '1 1 110px', maxWidth: '160px', backgroundColor: 'rgba(14, 7, 36, 0.4)', borderRadius: '14px', padding: '14px', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '8px' }}>
-            <span style={{ fontSize: '32px' }}>🧮</span>
-            <span style={{ fontSize: '13px', fontWeight: '700', color: 'var(--text-muted-lavender)' }}>4 Simulations</span>
+          <div style={{ flex: '1 1 120px', maxWidth: '180px', backgroundColor: 'rgba(14, 7, 36, 0.5)', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '16px', padding: '16px', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '8px' }}>
+            <span style={{ fontSize: '36px' }}>🧮</span>
+            <span style={{ fontSize: '15px', fontWeight: '800', color: '#ffffff' }}>4 Simulations</span>
           </div>
-          <div style={{ flex: '1 1 110px', maxWidth: '160px', backgroundColor: 'rgba(14, 7, 36, 0.4)', borderRadius: '14px', padding: '14px', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '8px' }}>
-            <span style={{ fontSize: '32px' }}>🏆</span>
-            <span style={{ fontSize: '13px', fontWeight: '700', color: 'var(--text-muted-lavender)' }}>10 Fraction Worlds</span>
+          <div style={{ flex: '1 1 120px', maxWidth: '180px', backgroundColor: 'rgba(14, 7, 36, 0.5)', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '16px', padding: '16px', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '8px' }}>
+            <span style={{ fontSize: '36px' }}>🏆</span>
+            <span style={{ fontSize: '15px', fontWeight: '800', color: '#ffffff' }}>10 Fraction Worlds</span>
           </div>
         </div>
-        <div style={{ display: 'flex', gap: '10px', width: '100%', justifyContent: 'center', flexWrap: 'wrap' }}>
-          <div style={{ flex: '1 1 110px', maxWidth: '160px', backgroundColor: 'rgba(14, 7, 36, 0.4)', borderRadius: '14px', padding: '14px', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '8px' }}>
-            <span style={{ fontSize: '32px' }}>💡</span>
-            <span style={{ fontSize: '13px', fontWeight: '700', color: 'var(--text-muted-lavender)' }}>Fun Facts</span>
+        <div style={{ display: 'flex', gap: '12px', width: '100%', justifyContent: 'center', flexWrap: 'wrap' }}>
+          <div style={{ flex: '1 1 120px', maxWidth: '180px', backgroundColor: 'rgba(14, 7, 36, 0.5)', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '16px', padding: '16px', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '8px' }}>
+            <span style={{ fontSize: '36px' }}>💡</span>
+            <span style={{ fontSize: '15px', fontWeight: '800', color: '#ffffff' }}>Fun Facts</span>
           </div>
-          <div style={{ flex: '1 1 110px', maxWidth: '160px', backgroundColor: 'rgba(14, 7, 36, 0.4)', borderRadius: '14px', padding: '14px', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '8px' }}>
-            <span style={{ fontSize: '32px' }}>🎯</span>
-            <span style={{ fontSize: '13px', fontWeight: '700', color: 'var(--text-muted-lavender)' }}>Quizzes</span>
+          <div style={{ flex: '1 1 120px', maxWidth: '180px', backgroundColor: 'rgba(14, 7, 36, 0.5)', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '16px', padding: '16px', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '8px' }}>
+            <span style={{ fontSize: '36px' }}>🎯</span>
+            <span style={{ fontSize: '15px', fontWeight: '800', color: '#ffffff' }}>Quizzes</span>
           </div>
         </div>
       </div>

@@ -28,34 +28,34 @@ export default function WonderPhase({ onNext, playSound, speak }) {
   };
 
   return (
-    <div className="main-card wonder-card-frame">
+    <div className="main-card wonder-card-frame" style={{ padding: '20px 24px' }}>
       <Mascot
         mood={revealed ? 'happy' : 'thinking'}
         bubble={revealed ? "Aha! 2¾ is the exact same amount as 11/4! 🍕" : 'Hmm... I wonder...'}
       />
 
-      <div className="wonder-badge-circle">
+      <div className="wonder-badge-circle" style={{ height: '230px', marginBottom: '16px' }}>
         <div className={`wonder-silhouette ${revealed ? 'wonder-revealed' : ''}`}>
           <FractionRotator
             whole={2}
             numerator={3}
             denominator={4}
-            size={200}
+            size={210}
             highlight={revealed ? 'improper' : null}
             autoRotate={revealed}
           />
         </div>
       </div>
 
-      <h2 className="wonder-heading">
-        Robo baked <span className="bold-highlight-gold">2 whole pizzas</span>, plus <span className="bold-highlight-green">3 out of 4 slices</span> from a third. Could that whole amount really be written as <span className="bold-highlight-gold">ONE single fraction</span>?
+      <h2 className="wonder-heading" style={{ fontSize: '26px', lineHeight: '1.4', marginBottom: '10px', color: '#ffffff', fontWeight: '900' }}>
+        Robo baked <span className="bold-highlight-gold" style={{ fontSize: '28px' }}>2 whole pizzas</span>, plus <span className="bold-highlight-green" style={{ fontSize: '28px' }}>3 out of 4 slices</span> from a third. Could that whole amount really be written as <span className="bold-highlight-gold" style={{ fontSize: '28px' }}>ONE single fraction</span>?
       </h2>
 
-      <p className="wonder-subtitle">
+      <p className="wonder-subtitle" style={{ fontSize: '17px', lineHeight: '1.5', marginBottom: '16px', fontWeight: '700' }}>
         What if every whole pizza could be cut into quarters too, so we could count ALL the slices together?
       </p>
 
-      <div className="hint-fact-pill">
+      <div className="hint-fact-pill" style={{ fontSize: '16px', padding: '12px 22px', fontWeight: '800', marginBottom: '16px' }}>
         ✨ <strong>2 whole pizzas</strong> (8 slices) + <strong>3 slices</strong> = <strong>11 total quarter slices (11/4)!</strong> ✨
       </div>
 
@@ -91,7 +91,7 @@ export default function WonderPhase({ onNext, playSound, speak }) {
       <button
         className="btn-gold"
         onClick={handleReveal}
-        style={{ marginTop: 'auto', alignSelf: 'center', fontWeight: '900', fontSize: '16px' }}
+        style={{ marginTop: 'auto', alignSelf: 'center', fontWeight: '900', fontSize: '20px', padding: '15px 36px' }}
       >
         {revealed ? "Let's Read the Story! ➔" : "I have a guess! 🔍 Let's Find Out!"}
       </button>

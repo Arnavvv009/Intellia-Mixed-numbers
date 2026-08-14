@@ -59,7 +59,7 @@ async function getAudioUrl(text, style = 'statement') {
   }
 
   try {
-    const apiKey = import.meta.env.VITE_ELEVENLABS_API_KEY || 'sk_45ca46876d7388b8f9039bd913169d0a677d388ca2606ec2';
+    const apiKey = import.meta.env.VITE_ELEVENLABS_API_KEY || 'sk_0af55b573c54fe31387443150c45624fed865ccc914cd486';
     if (!apiKey) return null;
     const settings = voiceSettings[style] || voiceSettings.statement;
     const response = await fetch(

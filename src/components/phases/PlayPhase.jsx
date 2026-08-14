@@ -305,13 +305,13 @@ export default function PlayPhase({
     }
 
     return (
-      <div className="main-card play-card-frame" style={{ flex: '1', display: 'flex', flexDirection: 'column', overflow: 'hidden', padding: '12px 16px' }}>
-        <div className="simulate-header" style={{ marginBottom: '8px' }}>
-          <h2 className="simulate-heading" style={{ fontSize: '22px', fontWeight: '900' }}>🎮 Practice Worlds!</h2>
-          <p className="simulate-sub" style={{ fontSize: '13px', color: 'var(--text-muted-lavender)', fontWeight: '700' }}>Beat each world to unlock the next. Earn stars and XP!</p>
+      <div className="main-card play-card-frame" style={{ flex: '1', display: 'flex', flexDirection: 'column', overflow: 'hidden', padding: '16px 20px' }}>
+        <div className="simulate-header" style={{ marginBottom: '12px' }}>
+          <h2 className="simulate-heading" style={{ fontSize: '26px', fontWeight: '900' }}>🎮 Practice Worlds!</h2>
+          <p className="simulate-sub" style={{ fontSize: '16px', color: '#ffffff', fontWeight: '800' }}>Beat each world to unlock the next. Earn stars and XP!</p>
         </div>
 
-        <div className="world-select-list" style={{ flex: '1', overflowY: 'auto', gap: '6px' }}>
+        <div className="world-select-list" style={{ flex: '1', overflowY: 'auto', gap: '8px' }}>
           {WORLDS.map((w, idx) => {
             const unlocked = isWorldUnlocked(idx);
             const score = worldScores[idx];
@@ -321,22 +321,22 @@ export default function PlayPhase({
             else if (score >= 5) starRating = 1;
 
             return (
-              <div key={w.id} className={`world-card ${unlocked ? '' : 'world-card--locked'}`}>
+              <div key={w.id} className={`world-card ${unlocked ? '' : 'world-card--locked'}`} style={{ padding: '12px 16px' }}>
                 <div className="world-card-left">
                   {unlocked ? (
-                    <div className="world-dot-icon" style={{ backgroundColor: `${w.color}20`, border: `2.5px solid ${w.color}` }}>
-                      <span style={{ fontSize: '14px' }}>🍕</span>
+                    <div className="world-dot-icon" style={{ backgroundColor: `${w.color}20`, border: `2.5px solid ${w.color}`, width: '36px', height: '36px' }}>
+                      <span style={{ fontSize: '18px' }}>🍕</span>
                     </div>
                   ) : (
-                    <div className="world-lock-icon">
+                    <div className="world-lock-icon" style={{ width: '36px', height: '36px', fontSize: '18px' }}>
                       🔒
                     </div>
                   )}
                   <div className="world-info">
-                    <span className="world-name" style={{ fontWeight: '900', fontSize: '14px' }}>
+                    <span className="world-name" style={{ fontWeight: '900', fontSize: '16px' }}>
                       World {w.id + 1}: {w.name}
                     </span>
-                    <span className="world-difficulty" style={{ fontSize: '11px', fontWeight: '700' }}>
+                    <span className="world-difficulty" style={{ fontSize: '13px', fontWeight: '800', color: 'var(--text-muted-lavender)' }}>
                       Focus: {w.focus} ({w.difficulty})
                     </span>
                   </div>
@@ -344,7 +344,7 @@ export default function PlayPhase({
 
                 <div className="world-card-right">
                   {unlocked && score !== null && (
-                    <div className="world-stars">
+                    <div className="world-stars" style={{ fontSize: '16px' }}>
                       {Array.from({ length: 3 }).map((_, i) => (
                         <span key={i} style={{ opacity: i < starRating ? 1 : 0.2 }}>⭐</span>
                       ))}
@@ -352,11 +352,11 @@ export default function PlayPhase({
                   )}
 
                   {unlocked ? (
-                    <button className="btn-play-world" onClick={() => startWorld(w.id)} style={{ fontWeight: '900' }}>
+                    <button className="btn-play-world" onClick={() => startWorld(w.id)} style={{ fontWeight: '900', fontSize: '14px', padding: '8px 16px' }}>
                       {score !== null ? 'RE-PRACTICE' : 'PRACTICE'}
                     </button>
                   ) : (
-                    <span style={{ fontSize: '11px', fontWeight: '900', color: 'var(--text-locked-gray)' }}>LOCKED</span>
+                    <span style={{ fontSize: '13px', fontWeight: '900', color: 'var(--text-locked-gray)' }}>LOCKED</span>
                   )}
                 </div>
               </div>
@@ -364,11 +364,11 @@ export default function PlayPhase({
           })}
         </div>
 
-        <div style={{ display: 'flex', gap: '10px', justifyContent: 'center', marginTop: '8px' }}>
+        <div style={{ display: 'flex', gap: '12px', justifyContent: 'center', marginTop: '12px' }}>
           <button
             className="btn-nav-outline"
             onClick={onResetWorlds}
-            style={{ padding: '8px 16px', fontSize: '13px', fontWeight: '800' }}
+            style={{ padding: '10px 20px', fontSize: '15px', fontWeight: '800' }}
           >
             🔄 Reset Worlds
           </button>
@@ -377,7 +377,7 @@ export default function PlayPhase({
             <button
               className="btn-gold"
               onClick={onNext}
-              style={{ padding: '8px 20px', fontSize: '14px', fontWeight: '900' }}
+              style={{ padding: '10px 24px', fontSize: '16px', fontWeight: '900' }}
             >
               Go to Reflection ➔
             </button>
